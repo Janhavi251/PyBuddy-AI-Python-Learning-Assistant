@@ -1,0 +1,14 @@
+# pyBuddy — Python Basics Learning Buddy
+# Install: python -m pip install -r requirements.txt
+
+# Web framework — 1.40+ supports Pillow 11 (pre-built wheels, no zlib needed)
+streamlit==1.40.0
+
+# OpenAI-compatible client — works with Groq API
+openai>=1.57.0
+
+# Environment variable loader
+python-dotenv==1.0.1
+
+# Password hashing
+bcrypt==4.2.1

@@ -1,0 +1,16 @@
+# Environment variables — never commit secrets
+.env
+
+# Session store — local only
+.session_store.json
+
+# Database — local only
+pybuddy.db
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Streamlit local config
+.streamlit/secrets.toml
